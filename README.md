@@ -1,34 +1,35 @@
-<p align="center"><img src="https://taeseong.dev/logos/hades-mark.png" width="56" height="56" alt="Hades"></p>
+<a href="https://taeseong.dev/en"><img src="assets/profile-banner.png" width="100%" alt="Taeseong Kim · AI &amp; Full-stack Engineer · CTO at sAI"></a>
 
-<h1 align="center">Taeseong Kim · 김태성</h1>
-
-<p align="center"><strong>AI &amp; Full-stack Engineer · CTO at sAI</strong></p>
-<p align="center">I build AI products from the initial spec through deployment.</p>
 <p align="center">
-  <a href="https://taeseong.dev/">포트폴리오</a> ·
-  <a href="https://taeseong.dev/en">Portfolio in English</a> ·
+  <a href="https://taeseong.dev/">포트폴리오</a>
+  &nbsp;·&nbsp;
+  <a href="https://taeseong.dev/en">English Portfolio</a>
+  &nbsp;·&nbsp;
   <a href="https://taeseong.dev/resume/en">Résumé</a>
+  &nbsp;·&nbsp;
+  <a href="https://taeseong.dev/notes">Engineering Notes</a>
 </p>
 
-## Selected work
+## 2026 in numbers
 
-### [Cubivora Studio](https://taeseong.dev/en/projects/cubivora-studio)
-Designed the spec-graph code generation engine and sandbox build pipeline that turn a product plan into a runnable app.
+<img src="assets/engineering-activity.png" width="100%" alt="Monthly GitHub activity from January 1 to December 15, 2026. 14,009 contributions on 228 active days. Loople: 1,105 merged pull requests across 10 repositories. 7 awards and placements, and 3 patent applications as an inventor.">
 
-### [Loople AI Seller Office](https://taeseong.dev/en/projects/loople)
-Built and deployed the seller workspace end to end. Sellers can create listings by speaking in their dialect or uploading a photo of a handwritten note.
+<sub>GitHub activity through Dec 15, 2026 · <a href="https://taeseong.dev/projects/loople">Loople case study</a> · <a href="https://taeseong.dev/#awards">Awards and patents</a></sub>
 
-### [Tusah](https://taeseong.dev/en/projects/tusah)
-Built admin, member, and HQ portals plus the Go API for a multi-tenant platform that helps taekwondo schools manage memberships and payments.
+## Selected products
+
+<p align="center">
+  <a href="https://taeseong.dev/en/projects/cubivora-studio"><img src="https://taeseong.dev/projects/cubivora-studio/deploy.jpg" width="46%" alt="Cubivora Studio deployment interface"></a>
+  &nbsp;
+  <a href="https://taeseong.dev/en/projects/loople"><img src="https://taeseong.dev/projects/loople-seller-office/seller-dashboard.jpg" width="46%" alt="Loople AI Seller Office dashboard"></a>
+</p>
+
+- **[Cubivora Studio](https://taeseong.dev/en/projects/cubivora-studio)** — Designed the spec-graph code generation engine and sandbox build pipeline that turn plans into runnable apps. Gold at the Korea Software Technology Awards.
+- **[Loople AI Seller Office](https://taeseong.dev/en/projects/loople)** — Built and deployed the seller workspace end to end, so sellers can list products in their dialect or from a photo of a handwritten note.
+- **[Tusah](https://taeseong.dev/en/projects/tusah)** — Built the Go API and three portals for US taekwondo schools to manage memberships, operations, and payments.
 
 ## Public code
 
-- [Namum / Groundwork](https://github.com/kts6450/Groundwork) uses public licensing records to compare three-year restaurant survival across locations and categories.
+- [Namum / Groundwork](https://github.com/kts6450/Groundwork) compares three-year restaurant survival across locations and categories using public licensing records.
 - [WageGuard](https://github.com/kts6450/WageGuard) uses public data to help prioritize inspections for wage-theft risk.
-- [HomeFit100](https://github.com/kts6450/homefit100) counts fitness test reps from a phone camera using in-browser pose estimation.
-
-## Recognition
-
-**Gold** at the Korea Software Technology Awards · **Silver** at the Seoul International Invention Fair · **3 patent applications** as an inventor
-
-[Engineering notes](https://taeseong.dev/notes) · [Awards and patent details](https://taeseong.dev/#awards)
+- [HomeFit100](https://github.com/kts6450/homefit100) counts fitness test reps from a phone camera with in-browser pose estimation.
