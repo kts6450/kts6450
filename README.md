@@ -12,9 +12,9 @@
 
 ## 2026 in numbers
 
-<img src="assets/engineering-activity.png" width="100%" alt="Monthly GitHub activity from January 1 to December 15, 2026. 14,009 contributions on 228 active days. Loople: 1,105 merged pull requests across 10 repositories. 7 awards and placements, and 3 patent applications as an inventor.">
+<img src="assets/engineering-activity-h2.png" width="100%" alt="2026 GitHub activity through December 15: 14,010 contributions on 228 active days. The monthly chart shows July through December 15. Loople: 1,105 merged pull requests across 10 repositories. 7 awards and placements, and 3 patent applications as an inventor.">
 
-<sub>GitHub activity through Dec 15, 2026 · <a href="https://taeseong.dev/projects/loople">Loople case study</a> · <a href="https://taeseong.dev/#awards">Awards and patents</a></sub>
+<sub>Annual totals through Dec 15, 2026 · Monthly chart from July · <a href="https://taeseong.dev/projects/loople">Loople case study</a> · <a href="https://taeseong.dev/#awards">Awards and patents</a></sub>
 
 ## Selected products
 
